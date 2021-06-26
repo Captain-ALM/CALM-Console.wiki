@@ -1,3 +1,10 @@
+# **PROJECT SUPERSEDED**
+A new mono and .net supporting project is now maintained at [Captain ALM Console](https://github.com/Captain-ALM/Captain-ALM-Console).
+
+
+***
+
+
 First, create a new project in visual studio in class library mode.
 The go to Properties -> References -> Add Reference -> Then Browse and Select cnsrapi.dll -> Ok X2 -> Save
 
